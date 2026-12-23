@@ -389,6 +389,7 @@ Tools
 * :o2: [LMMS](https://lmms.io/) - digital audio workstation software 
 * :free: [MadTracker](http://www.madtracker.org/main.php) - a powerful and efficient approach to making music. Versatility and compatibility are guaranteed due to full VST™, ASIO™, and ReWire™ support.
 * :o2: [Musagi](http://www.drpetter.se/project_musagi.html) - fairly large and sophisticated music editor and synthesizer 
+* :free: [Oddwave Signal Forge](https://oddwavelab.com/tools/signal-forge/) - Procedural WebAudio sci-fi UI and HUD sound synthesizer with instant WAV export directly in the browser.
 * :free: [PulseBoy](http://www.pulseboy.com/) web-based musical sequencer which only uses 8bit sounds and samples 
 * :o2: [Rosegarden](http://www.rosegardenmusic.com/) - music composition and editing environmen 
 * :heavy_dollar_sign: [Soundation](https://soundation.com/) - Online Professional music studio.
@@ -491,6 +492,7 @@ Tools
 ### Texturing
 
 * :heavy_dollar_sign: [FilterForge](https://www.filterforge.com/) - A plugin for Adobe Photoshop that allows you to build your own filters. 
+* :free: [Oddwave Sky Forge](https://oddwavelab.com/forge/) - Browser-based procedural 4K/8K 16-bit EXR space HDRI and Split-IBL generator with Blender, Unity, and Godot importers. Runs locally with no signup and free commercial use.
 * :heavy_dollar_sign: [PixPlant](http://www.pixplant.com/) - Smart 3D texturing tool that creates high quality normal, displacement, specular maps and seamless textures from photos. 
 
 
@@ -508,6 +510,7 @@ Tools
 * :o2: [Krita](https://krita.org/) - Sketching and painting, offering an end-to-end solution for creating digital painting files from scratch by masters.
 * :o2: [Inkscape](https://inkscape.org/) - Inkscape is a free and open-source vector graphics editor for traditional Unix-compatible systems such as GNU/Linux, BSD derivatives and Illumos, as well as Windows and macOS.
 * :free: [Paint.NET](http://www.getpaint.net/) - Paint.NET is free image and photo editing software for PCs that run Windows. 
+* :free: [Oddwave EXR Viewer](https://oddwavelab.com/tools/exr-viewer/) - Local zero-upload 16/32-bit OpenEXR viewer for game and VFX textures with multilayer passes, ACEScg/AgX tone mapping, exposure EV, and NaN/Inf detection.
 * :heavy_dollar_sign: [Pixelmator](http://www.pixelmator.com) - Full-featured image editing app for the Mac
 * :heavy_dollar_sign: [Affinity Designer](https://affinity.serif.com/en-us/designer/) - Professional graphic design software, easy to use and fast 
 * :heavy_dollar_sign: [Affinity Photo](https://affinity.serif.com/en-us/photo/) - Professional photo editing software 
